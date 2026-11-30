@@ -10,8 +10,8 @@ import { Component } from '@angular/core';
 export class DataComponent {
   infoItems = [
     { key: 'Age', value: '2 years old' },
-    { key: 'Height', value: '88cm' },
-    { key: 'Weight', value: '12.5kg' },
+    { key: 'Height', value: '90cm' },
+    { key: 'Weight', value: '13kg' },
     { key: 'Blood Type', value: 'A' },
     { key: 'Likes', value: 'Mom, Dad, Halmi, Bus, Doll' },
     { key: 'Dislikes', value: 'Sleep alone' },
